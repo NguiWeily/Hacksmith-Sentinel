@@ -1,0 +1,1 @@
+Include a 60-90s demo video showing: scan -> UI -> remediation -> re-scan. Attach sentinel-evidence.sqlite as artifact.
